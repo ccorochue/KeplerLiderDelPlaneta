@@ -9,7 +9,7 @@
 <?import javafx.scene.shape.Circle?>
 <?import javafx.scene.text.Font?>
 
-<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="1000.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1">
+<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="1000.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.kepler.keplerjuego.SubirNivelController">
    <children>
       <AnchorPane prefHeight="600.0" prefWidth="1000.0">
          <children>
@@ -18,17 +18,17 @@
                   <Image url="@images/ventana_modal.jpg" />
                </image>
             </ImageView>
-            <Button layoutX="32.0" layoutY="14.0" mnemonicParsing="false" prefHeight="41.0" prefWidth="141.0" style="-fx-background-color: #FFC107; -fx-background-radius: 50px; -fx-border-color: #daa400; -fx-border-style: solid; -fx-border-width: 4px; -fx-border-radius: 50px;" text="280" textAlignment="RIGHT" textFill="#7c5b00">
+            <Button fx:id="btnDinero" layoutX="32.0" layoutY="14.0" mnemonicParsing="false" prefHeight="41.0" prefWidth="141.0" style="-fx-background-color: #FFC107; -fx-background-radius: 50px; -fx-border-color: #daa400; -fx-border-style: solid; -fx-border-width: 4px; -fx-border-radius: 50px;" text="280" textAlignment="RIGHT" textFill="#7c5b00">
                <font>
                   <Font name="Comic Sans MS Bold" size="16.0" />
                </font>
             </Button>
-            <Button layoutX="32.0" layoutY="60.0" mnemonicParsing="false" prefHeight="41.0" prefWidth="141.0" style="-fx-background-color: #FF4B4B; -fx-background-radius: 50px; -fx-border-color: #bc0000; -fx-border-style: solid; -fx-border-width: 4px; -fx-border-radius: 50px;" text="70/100" textFill="WHITE">
+            <Button fx:id="btnSalud" layoutX="32.0" layoutY="60.0" mnemonicParsing="false" prefHeight="41.0" prefWidth="141.0" style="-fx-background-color: #FF4B4B; -fx-background-radius: 50px; -fx-border-color: #bc0000; -fx-border-style: solid; -fx-border-width: 4px; -fx-border-radius: 50px;" text="70/100" textFill="WHITE">
                <font>
                   <Font name="Comic Sans MS Bold" size="16.0" />
                </font>
             </Button>
-            <Button layoutX="32.0" layoutY="106.0" mnemonicParsing="false" prefHeight="41.0" prefWidth="141.0" style="-fx-background-color: #4FC3F7; -fx-background-radius: 50px; -fx-border-color: #3585a4; -fx-border-style: solid; -fx-border-width: 4px; -fx-border-radius: 50px;" text="40/100" textFill="#1f576b">
+            <Button fx:id="btnDefensa" layoutX="32.0" layoutY="106.0" mnemonicParsing="false" prefHeight="41.0" prefWidth="141.0" style="-fx-background-color: #4FC3F7; -fx-background-radius: 50px; -fx-border-color: #3585a4; -fx-border-style: solid; -fx-border-width: 4px; -fx-border-radius: 50px;" text="40/100" textFill="#1f576b">
                <font>
                   <Font name="Comic Sans MS Bold" size="16.0" />
                </font>
@@ -38,22 +38,22 @@
                   <Image url="@images/icono_dinero.png" />
                </image>
             </ImageView>
-            <ImageView fitHeight="78.0" fitWidth="81.0" layoutY="42.0" pickOnBounds="true" preserveRatio="true">
+            <ImageView fitHeight="55.0" fitWidth="55.0" layoutX="13.0" layoutY="53.0" pickOnBounds="true" preserveRatio="true">
                <image>
                   <Image url="@images/icono_salud.png" />
                </image>
             </ImageView>
-            <ImageView fitHeight="65.0" fitWidth="66.0" layoutX="7.0" layoutY="94.0" pickOnBounds="true" preserveRatio="true">
+            <ImageView fitHeight="55.0" fitWidth="55.0" layoutX="12.0" layoutY="99.0" pickOnBounds="true" preserveRatio="true">
                <image>
                   <Image url="@images/icono_defensa.png" />
                </image>
             </ImageView>
-            <Button layoutX="787.0" layoutY="14.0" mnemonicParsing="false" prefHeight="41.0" prefWidth="192.0" style="-fx-background-color: #ec7dff; -fx-background-radius: 50px; -fx-border-color: #8f4c9a; -fx-border-style: solid; -fx-border-width: 4px; -fx-border-radius: 50px;" text="Nivel 2  - Epidemia" textAlignment="RIGHT" textFill="WHITE">
+            <Button fx:id="btnNivel" layoutX="787.0" layoutY="14.0" mnemonicParsing="false" prefHeight="41.0" prefWidth="192.0" style="-fx-background-color: #ec7dff; -fx-background-radius: 50px; -fx-border-color: #8f4c9a; -fx-border-style: solid; -fx-border-width: 4px; -fx-border-radius: 50px;" text="Nivel 2  - Epidemia" textAlignment="RIGHT" textFill="WHITE">
                <font>
                   <Font name="Comic Sans MS Bold" size="16.0" />
                </font>
             </Button>
-            <Button layoutX="787.0" layoutY="60.0" mnemonicParsing="false" prefHeight="41.0" prefWidth="192.0" style="-fx-background-color: #9494ff; -fx-background-radius: 50px; -fx-border-color: #51518d; -fx-border-style: solid; -fx-border-width: 4px; -fx-border-radius: 50px;" text="Turno 1 de 4" textAlignment="RIGHT" textFill="WHITE">
+            <Button fx:id="btnTurno" layoutX="787.0" layoutY="60.0" mnemonicParsing="false" prefHeight="41.0" prefWidth="192.0" style="-fx-background-color: #9494ff; -fx-background-radius: 50px; -fx-border-color: #51518d; -fx-border-style: solid; -fx-border-width: 4px; -fx-border-radius: 50px;" text="Turno 1 de 4" textAlignment="RIGHT" textFill="WHITE">
                <font>
                   <Font name="Comic Sans MS Bold" size="16.0" />
                </font>
@@ -63,10 +63,10 @@
                   <Font name="Comic Sans MS Bold" size="16.0" />
                </font>
             </Button>
-            <Circle fill="#ff7070" layoutX="898.0" layoutY="127.0" radius="11.0" stroke="BLACK" strokeType="INSIDE" />
-            <Circle fill="#ff7070" layoutX="928.0" layoutY="127.0" radius="11.0" stroke="BLACK" strokeType="INSIDE" />
-            <Circle fill="WHITE" layoutX="956.0" layoutY="127.0" radius="11.0" stroke="BLACK" strokeType="INSIDE" />
-            <Button layoutX="411.0" layoutY="435.0" mnemonicParsing="false" prefHeight="65.0" prefWidth="178.0" style="-fx-background-color: #6BCB2B; -fx-background-radius: 50px; -fx-border-color: #53A01D; -fx-border-style: solid; -fx-border-width: 4px; -fx-border-radius: 50px;" text="Continuar" textAlignment="RIGHT" textFill="WHITE">
+            <Circle fx:id="circuloError1" fill="#ff7070" layoutX="898.0" layoutY="127.0" radius="11.0" stroke="BLACK" strokeType="INSIDE" />
+            <Circle fx:id="circuloError2" fill="#ff7070" layoutX="928.0" layoutY="127.0" radius="11.0" stroke="BLACK" strokeType="INSIDE" />
+            <Circle fx:id="circuloError3" fill="WHITE" layoutX="956.0" layoutY="127.0" radius="11.0" stroke="BLACK" strokeType="INSIDE" />
+            <Button fx:id="btnContinuar" onAction="#continuar" layoutX="411.0" layoutY="435.0" mnemonicParsing="false" prefHeight="65.0" prefWidth="178.0" style="-fx-background-color: #6BCB2B; -fx-background-radius: 50px; -fx-border-color: #53A01D; -fx-border-style: solid; -fx-border-width: 4px; -fx-border-radius: 50px;" text="Continuar" textAlignment="RIGHT" textFill="WHITE">
                <font>
                   <Font name="Comic Sans MS Bold" size="21.0" />
                </font>
