@@ -39,7 +39,7 @@ public class PrincipalController {
         dinero.setText("" + planeta.getDinero());
         salud.setText(planeta.getSalud() + "/100");
         defensa.setText(planeta.getDefensa() + "/100");
-        nivelBtn.setText("Nivel " + niveles[nivel].getNumeroNivel());
+        nivelBtn.setText("Nivel " + niveles[nivel].getNumeroNivel() + " - " + niveles[nivel].getNombre());
         turnoBtn.setText("Turno " + Math.min(turno + 1, 4) + " de 4");
         Circle[] c = {e1, e2, e3};
         for (int i = 0; i < 3; i++) {
@@ -50,7 +50,7 @@ public class PrincipalController {
     @FXML private Button btnDinero, btnSalud, btnDefensa, btnNivel, btnTurno;
     @FXML private Circle circuloError1, circuloError2, circuloError3;
     @FXML private Label lblEventoTitulo, lblEventoDescripcion, lblDesc1, lblDesc2, lblDesc3;
-    @FXML private Button btnCosto1, btnCosto2, btnCosto3, btnEfecto1, btnEfecto2, btnEfecto3, btnJugar1;
+    @FXML private Button btnCosto1, btnCosto2, btnCosto3, btnEfecto1, btnEfecto2, btnEfecto3, btnJugar1, btnJugar2, btnJugar3;
 
     private CartaEvento evento;
 
@@ -63,11 +63,24 @@ public class PrincipalController {
         Label[] desc = {lblDesc1, lblDesc2, lblDesc3};
         Button[] costo = {btnCosto1, btnCosto2, btnCosto3};
         Button[] efecto = {btnEfecto1, btnEfecto2, btnEfecto3};
+        int dineroActual = planeta.getDinero();
         for (int i = 0; i < 3; i++) {
             CartaOpcion op = evento.getOpciones().get(i);
             desc[i].setText(op.getTitulo());
             costo[i].setText("" + op.getCambioDinero());
             efecto[i].setText("" + op.getCambioSalud());
+            if (dineroActual + op.getCambioDinero() < 0) {
+                switch (i){
+                    case 0:
+                        btnJugar1.setDisable(true);
+                        break;
+                    case 1:
+                        btnJugar2.setDisable(true);
+                        break;
+                    case 2:
+                        btnJugar3.setDisable(true);
+                }
+            }
         }
     }
 
@@ -97,6 +110,7 @@ public class PrincipalController {
             planeta.reiniciarErrores();
         }
         resultado = new ResultadoDecision(op, estado);
+        if (btnJugar1.isDisable()) btnJugar1.setDisable(false);
         irA(btnJugar1, "pantalla_principal_modal.fxml");
     }
 }

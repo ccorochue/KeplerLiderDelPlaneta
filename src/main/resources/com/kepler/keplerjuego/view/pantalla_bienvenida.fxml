@@ -7,7 +7,6 @@
 <?import javafx.scene.layout.VBox?>
 <?import javafx.scene.text.Font?>
 
-
 <VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="1000.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.kepler.keplerjuego.BienvenidaController">
    <children>
       <AnchorPane prefHeight="600.0" prefWidth="1000.0">
@@ -17,7 +16,7 @@
                   <Image url="@images/ventana_bienvenida.jpg" />
                </image>
             </ImageView>
-            <Button fx:id="btnJugar" onAction="#jugar" layoutX="394.0" layoutY="498.0" mnemonicParsing="false" prefHeight="64.0" prefWidth="212.0" style="-fx-background-color: #6BCB2B; -fx-background-radius: 50px; -fx-border-color: #53A01D; -fx-border-style: solid; -fx-border-width: 4px; -fx-border-radius: 50px; -fx-cursor: hand;" text="JUGAR" textAlignment="CENTER" textFill="WHITE">
+            <Button fx:id="btnJugar" layoutX="365.0" layoutY="499.0" mnemonicParsing="false" onAction="#jugar" prefHeight="64.0" prefWidth="271.0" style="-fx-background-color: #6BCB2B; -fx-background-radius: 50px; -fx-border-color: #53A01D; -fx-border-style: solid; -fx-border-width: 4px; -fx-border-radius: 50px; -fx-cursor: hand;" text="INSTRUCCIONES" textAlignment="CENTER" textFill="WHITE">
                <font>
                   <Font name="Comic Sans MS Bold" size="24.0" />
                </font>

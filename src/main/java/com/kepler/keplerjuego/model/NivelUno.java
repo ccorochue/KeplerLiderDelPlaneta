@@ -32,7 +32,7 @@ public class NivelUno extends Nivel {
         granizada.agregarOpcion(new CartaOpcion(
                 "Regalar una manta a cada familia",
                 "Las familias recibieron mantas, pero los techos siguen rotos y muchos se resfriaron.",
-                "", -20, 5, 0, "MALA"
+                "", -20, -25, 0, "MALA"
         ));
         this.eventos.add(granizada);
 
@@ -45,17 +45,17 @@ public class NivelUno extends Nivel {
         sequia.agregarOpcion(new CartaOpcion(
                 "Planta recicladora",
                 "Construir un sistema cerrado de purificación hídrica.",
-                "", -200, 15, 5, "MEJOR"
+                "", -450, 15, 5, "MEJOR"
         ));
         sequia.agregarOpcion(new CartaOpcion(
                 "Racionamiento estricto",
                 "Limitar el consumo diario de agua en todos los sectores.",
-                "", 0, 5, 0, "BUENA"
+                "", -50, 5, 0, "BUENA"
         ));
         sequia.agregarOpcion(new CartaOpcion(
                 "Sobreexplotar acuíferos",
                 "Extraer agua profunda sin filtrar contaminantes.",
-                "", 50, -25, 0, "MALA"
+                "", 50, -35, 0, "MALA"
         ));
         this.eventos.add(sequia);
 
@@ -78,7 +78,7 @@ public class NivelUno extends Nivel {
         plaga.agregarOpcion(new CartaOpcion(
                 "Ignorar la plaga",
                 "La plaga se extendió y más personas se enfermaron.",
-                "", 0, -10, 0, "MALA"
+                "", 0, -50, 0, "MALA"
         ));
         this.eventos.add(plaga);
 

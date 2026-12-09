@@ -48,7 +48,7 @@
                   <Image url="@images/icono_defensa.png" />
                </image>
             </ImageView>
-            <Button fx:id="btnNivel" layoutX="787.0" layoutY="14.0" mnemonicParsing="false" prefHeight="41.0" prefWidth="192.0" style="-fx-background-color: #ec7dff; -fx-background-radius: 50px; -fx-border-color: #8f4c9a; -fx-border-style: solid; -fx-border-width: 4px; -fx-border-radius: 50px;" text="Nivel 1 - Crecer" textAlignment="RIGHT" textFill="WHITE">
+            <Button fx:id="btnNivel" layoutX="740.0" layoutY="14.0" mnemonicParsing="false" prefHeight="41.0" prefWidth="240.0" style="-fx-background-color: #ec7dff; -fx-background-radius: 50px; -fx-border-color: #8f4c9a; -fx-border-style: solid; -fx-border-width: 4px; -fx-border-radius: 50px;" text="Nivel 1 - Crecer" textAlignment="RIGHT" textFill="WHITE">
                <font>
                   <Font name="Comic Sans MS Bold" size="16.0" />
                </font>
@@ -66,7 +66,7 @@
             <Circle fx:id="circuloError1" fill="#ff7070" layoutX="898.0" layoutY="127.0" radius="11.0" stroke="BLACK" strokeType="INSIDE" />
             <Circle fx:id="circuloError2" fill="#ff7070" layoutX="928.0" layoutY="127.0" radius="11.0" stroke="BLACK" strokeType="INSIDE" />
             <Circle fx:id="circuloError3" fill="#ff7070" layoutX="956.0" layoutY="127.0" radius="11.0" stroke="BLACK" strokeType="INSIDE" />
-            <Button fx:id="btnVolver" onAction="#volverAEmpezar" layoutX="387.0" layoutY="436.0" mnemonicParsing="false" prefHeight="65.0" prefWidth="232.0" style="-fx-background-color: #6BCB2B; -fx-background-radius: 50px; -fx-border-color: #53A01D; -fx-border-style: solid; -fx-border-width: 4px; -fx-border-radius: 50px;" text="Volver a empezar" textAlignment="RIGHT" textFill="WHITE">
+            <Button fx:id="btnVolver" layoutX="387.0" layoutY="436.0" mnemonicParsing="false" onAction="#volverAEmpezar" prefHeight="65.0" prefWidth="232.0" style="-fx-background-color: #6BCB2B; -fx-background-radius: 50px; -fx-border-color: #53A01D; -fx-border-style: solid; -fx-border-width: 4px; -fx-border-radius: 50px; -fx-cursor: hand;" text="Volver a empezar" textAlignment="RIGHT" textFill="WHITE">
                <font>
                   <Font name="Comic Sans MS Bold" size="21.0" />
                </font>

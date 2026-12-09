@@ -191,22 +191,22 @@
                   <Image url="@images/icono_salud.png" />
                </image>
             </ImageView>
-            <Button fx:id="btnJugar1" onAction="#jugarCarta1" layoutX="420.0" layoutY="492.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="141.0" style="-fx-background-color: #6BCB2B; -fx-background-radius: 50px; -fx-border-color: #53A01D; -fx-border-style: solid; -fx-border-width: 4px; -fx-border-radius: 50px;" text="Jugar carta" textFill="WHITE">
+            <Button fx:id="btnJugar1" layoutX="420.0" layoutY="492.0" mnemonicParsing="false" onAction="#jugarCarta1" prefHeight="25.0" prefWidth="141.0" style="-fx-background-color: #6BCB2B; -fx-background-radius: 50px; -fx-border-color: #53A01D; -fx-border-style: solid; -fx-border-width: 4px; -fx-border-radius: 50px; -fx-cursor: hand;" text="Jugar carta" textFill="WHITE">
                <font>
                   <Font name="Comic Sans MS Bold" size="16.0" />
                </font>
             </Button>
-            <Button fx:id="btnJugar2" onAction="#jugarCarta2" layoutX="611.0" layoutY="492.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="141.0" style="-fx-background-color: #6BCB2B; -fx-background-radius: 50px; -fx-border-color: #53A01D; -fx-border-style: solid; -fx-border-width: 4px; -fx-border-radius: 50px;" text="Jugar carta" textFill="WHITE">
+            <Button fx:id="btnJugar2" layoutX="611.0" layoutY="492.0" mnemonicParsing="false" onAction="#jugarCarta2" prefHeight="25.0" prefWidth="141.0" style="-fx-background-color: #6BCB2B; -fx-background-radius: 50px; -fx-border-color: #53A01D; -fx-border-style: solid; -fx-border-width: 4px; -fx-border-radius: 50px; -fx-cursor: hand;" text="Jugar carta" textFill="WHITE">
                <font>
                   <Font name="Comic Sans MS Bold" size="16.0" />
                </font>
             </Button>
-            <Button fx:id="btnJugar3" onAction="#jugarCarta3" layoutX="809.0" layoutY="492.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="141.0" style="-fx-background-color: #6BCB2B; -fx-background-radius: 50px; -fx-border-color: #53A01D; -fx-border-style: solid; -fx-border-width: 4px; -fx-border-radius: 50px;" text="Jugar carta" textFill="WHITE">
+            <Button fx:id="btnJugar3" layoutX="809.0" layoutY="492.0" mnemonicParsing="false" onAction="#jugarCarta3" prefHeight="25.0" prefWidth="141.0" style="-fx-background-color: #6BCB2B; -fx-background-radius: 50px; -fx-border-color: #53A01D; -fx-border-style: solid; -fx-border-width: 4px; -fx-border-radius: 50px; -fx-cursor: hand;" text="Jugar carta" textFill="WHITE">
                <font>
                   <Font name="Comic Sans MS Bold" size="16.0" />
                </font>
             </Button>
-            <Button fx:id="btnNivel" layoutX="787.0" layoutY="14.0" mnemonicParsing="false" prefHeight="41.0" prefWidth="192.0" style="-fx-background-color: #ec7dff; -fx-background-radius: 50px; -fx-border-color: #8f4c9a; -fx-border-style: solid; -fx-border-width: 4px; -fx-border-radius: 50px;" text="Nivel 1 - Crecer" textAlignment="RIGHT" textFill="WHITE">
+            <Button fx:id="btnNivel" layoutX="740.0" layoutY="14.0" mnemonicParsing="false" prefHeight="41.0" prefWidth="240.0" style="-fx-background-color: #ec7dff; -fx-background-radius: 50px; -fx-border-color: #8f4c9a; -fx-border-style: solid; -fx-border-width: 4px; -fx-border-radius: 50px;" text="Nivel 1 - Crecer" textAlignment="RIGHT" textFill="WHITE">
                <font>
                   <Font name="Comic Sans MS Bold" size="16.0" />
                </font>

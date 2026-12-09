@@ -10,6 +10,6 @@ public class BienvenidaController {
     @FXML
     private void jugar() {
         PrincipalController.nuevaPartida();
-        PrincipalController.irA(btnJugar, "pantalla_principal.fxml");
+        PrincipalController.irA(btnJugar, "pantalla_bienvenida_modal.fxml");
     }
 }

@@ -32,7 +32,7 @@ public class NivelDos extends Nivel {
         broteViral.agregarOpcion(new CartaOpcion(
                 "Ocultar el brote",
                 "Evitar el pánico manteniendo las actividades normales.",
-                "", 50, -30, -5, "MALA"
+                "", 10, -80, -5, "MALA"
         ));
         this.eventos.add(broteViral);
 
