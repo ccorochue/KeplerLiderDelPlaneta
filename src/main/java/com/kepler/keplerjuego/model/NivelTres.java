@@ -7,7 +7,7 @@ public class NivelTres extends Nivel {
 
     /** Crea el nivel El asteroide con sus metas y límite de errores. */
     public NivelTres() {
-        super(3, "El asteroide", 1100, 90, 80, 3);
+        super(3, "El asteroide", 0, 0, 100, 3);
     }
 
     /** Carga los cuatro eventos y sus alternativas para el tercer nivel. */
@@ -15,7 +15,7 @@ public class NivelTres extends Nivel {
     protected void cargarEventos() {
         // Evento 1: Lluvia de micrometeoritos
         CartaEvento micrometeoritos = new CartaEvento(
-                "Lluvia de Micrometeoritos",
+                "Asteroide a la vista",
                 "Fragmentos previos al asteroide principal golpean la atmósfera superior.",
                 "/com/kepler/keplerjuego/view/images/evento_meteoritos.png"
         );

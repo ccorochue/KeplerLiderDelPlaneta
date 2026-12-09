@@ -7,7 +7,7 @@ public class NivelDos extends Nivel {
 
     /** Crea el nivel La epidemia con sus metas y límite de errores. */
     public NivelDos() {
-        super(2, "La epidemia", 900, 90, 45, 3);
+        super(2, "La epidemia", 0, 50, 0, 3);
     }
 
     /** Carga los cuatro eventos y sus alternativas para el segundo nivel. */
@@ -15,7 +15,7 @@ public class NivelDos extends Nivel {
     protected void cargarEventos() {
         // Evento 1: Brote viral desconocido
         CartaEvento broteViral = new CartaEvento(
-                "Brote Viral Desconocido",
+                "Brote en la ciudad",
                 "Un patógeno transportado por el viento empieza a afectar a los colonos.",
                 "/com/kepler/keplerjuego/view/images/evento_brote.png"
         );
@@ -61,7 +61,7 @@ public class NivelDos extends Nivel {
 
         // Evento 3: Escasez de suministros médicos
         CartaEvento escasezMedica = new CartaEvento(
-                "Escasez Médica",
+                "Faltan medicinas",
                 "Los hospitales de campaña se quedan sin antibióticos ni oxígeno.",
                 "/com/kepler/keplerjuego/view/images/evento_hospital.png"
         );

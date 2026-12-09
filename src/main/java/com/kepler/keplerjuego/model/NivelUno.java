@@ -7,7 +7,7 @@ public class NivelUno extends Nivel {
 
     /** Crea el nivel Crecer con sus metas y límite de errores. */
     public NivelUno() {
-        super(1, "Crecer", 700, 85, 20, 3);
+        super(1, "Crecer", 0, 50, 0, 3);
     }
 
     /** Carga los cuatro eventos y sus alternativas para el primer nivel. */
@@ -15,30 +15,30 @@ public class NivelUno extends Nivel {
     protected void cargarEventos() {
         // Evento 1: Granizada inesperada
         CartaEvento granizada = new CartaEvento(
-                "Granizada Inesperada",
+                "Granizada",
                 "Una tormenta de granizo amenaza los primeros cultivos de la colonia.",
                 "/com/kepler/keplerjuego/view/images/evento_granizada.png"
         );
         granizada.agregarOpcion(new CartaOpcion(
-                "Domos térmicos",
-                "Instalar domos protectores reutilizables en los invernaderos.",
-                "", -150, 10, 10, "MEJOR"
+                "Comprar madera para reparar las casas",
+                "Los pobladores repararon sus techos y ya duermen secos y abrigados.",
+                "", -50, 20, 0, "MEJOR"
         ));
         granizada.agregarOpcion(new CartaOpcion(
-                "Lonas de emergencia",
-                "Cubrir los cultivos manualmente con lonas reforzadas.",
-                "", -50, 5, 0, "BUENA"
+                "Instalar calefacción en todas las casas",
+                "Todas las casas tienen calefacción y la gente ya no pasa frío.",
+                "", -400, 30, 0, "BUENA"
         ));
         granizada.agregarOpcion(new CartaOpcion(
-                "Ignorar tormenta",
-                "Confiar en que las plantas resistirán el clima.",
-                "", 0, -20, 0, "MALA"
+                "Regalar una manta a cada familia",
+                "Las familias recibieron mantas, pero los techos siguen rotos y muchos se resfriaron.",
+                "", -20, 5, 0, "MALA"
         ));
         this.eventos.add(granizada);
 
         // Evento 2: Sequía estacional
         CartaEvento sequia = new CartaEvento(
-                "Sequía Estacional",
+                "Sequía",
                 "Las reservas superficiales de agua han bajado drásticamente.",
                 "/com/kepler/keplerjuego/view/images/evento_sequia.png"
         );
@@ -61,24 +61,24 @@ public class NivelUno extends Nivel {
 
         // Evento 3: Plaga agrícola
         CartaEvento plaga = new CartaEvento(
-                "Plaga en Cultivos",
+                "Plaga en los cultivos",
                 "Insectos nativos de Kepler están devorando las cosechas.",
                 "/com/kepler/keplerjuego/view/images/evento_plaga.png"
         );
         plaga.agregarOpcion(new CartaOpcion(
-                "Control biológico",
-                "Introducir depredadores naturales inofensivos para el ecosistema.",
-                "", -150, 10, 5, "MEJOR"
+                "Fumigar los campos",
+                "Los insectos desaparecieron y los alimentos vuelven a estar sanos.",
+                "", -120, 20, 5, "MEJOR"
         ));
         plaga.agregarOpcion(new CartaOpcion(
-                "Cosecha temprana",
-                "Recolectar lo que queda antes de que avance la plaga.",
-                "", -50, 0, 0, "BUENA"
+                "Comprar comida a otro planeta",
+                "Hay comida para todos, aunque los campos siguen con plaga.",
+                "", -300, 25, 0, "BUENA"
         ));
         plaga.agregarOpcion(new CartaOpcion(
-                "Pesticida químico",
-                "Fumigar masivamente con compuestos tóxicos.",
-                "", -50, -20, 0, "MALA"
+                "Ignorar la plaga",
+                "La plaga se extendió y más personas se enfermaron.",
+                "", 0, -10, 0, "MALA"
         ));
         this.eventos.add(plaga);
 
